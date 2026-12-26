@@ -119,6 +119,7 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 
 <a id="lib-web"></a>
 ### Web APIs
+* [Labweave](https://labweave.co/labs/commercial/screening-medicinal-chemistry) - Keyless MCP endpoint (`https://labweave.co/api/mcp`) and open CC BY 4.0 directory ([Zenodo DOI 10.5281/zenodo.25668798](https://doi.org/10.5281/zenodo.25668798)) of 306 US and European commercial CROs (including 37 medicinal chemistry and screening labs) and university core pricing.
 
 * [webchem](https://github.com/ropensci/webchem) - Chemical Information from the Web.
 * [PubChemPy](http://pubchempy.readthedocs.io) - Python wrapper for the PubChem PUG REST API.
