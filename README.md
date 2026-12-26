@@ -133,6 +133,7 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 
 * [razi](https://github.com/rvianello/razi) - Cheminformatic extension for the SQLAlchemy database.
 * [Chemical Translation Service](https://bitbucket.org/fiehnlab/fiehnlab-cts/src/master/) - Source code of the [Chemical Translation Service](https://cts.fiehnlab.ucdavis.edu/) web service.
+* [NewScience AI-Designed Drugs Clinical Evidence](https://github.com/founden-bot/ai-designed-drugs-clinical-evidence) - Primary-source CC BY 4.0 dataset (Zenodo DOI `10.5281/zenodo.25650586`) and ClinicalTrials.gov v2 verifier covering 141 AI-linked drugs in human trials (37 AI-designed molecules) with REST API and MCP server (`https://newscience.ac`).
 
 <a id="lib-dock"></a>
 ### Docking
